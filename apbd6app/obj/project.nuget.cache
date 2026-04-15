@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "3AEgnCevX7k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Desktop\\pulpit\\APBD\\apbd6app\\apbd6app\\apbd6app.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
